@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Redes Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/10832/10832132.png">
+</head>
+<body>
+
+    <div class="container">
+        <div id="start-screen" class="screen">
+            <div class="icon-bounce">🚀</div>
+            <h1>Quiz Master: Redes</h1>
+            <p class="subtitle">Desafio: OSI, IP, VLANs e Cisco</p>
+            <button onclick="startGame()" class="btn-primary">Iniciar Desafio</button>
+        </div>
+
+        <div id="game-screen" class="screen hide">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-label">Questão</span>
+                    <span class="stat-value"><span id="current-q">1</span>/<span id="total-q">40</span></span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Pontos</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+
+            <h2 id="question-text">Carregando...</h2>
+
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+
+            <div class="control-area">
+                <button id="control-btn" class="btn-control disabled" onclick="handleControlClick()" disabled>Confirmar Resposta</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <div class="icon-bounce">🏆</div>
+            <h1>Resultado Final</h1>
+            <div class="score-box">
+                <span id="final-score">0</span> / <span id="final-total">0</span>
+            </div>
+            <p id="result-message">Mensagem...</p>
+            <button onclick="restartGame()" class="btn-primary">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
